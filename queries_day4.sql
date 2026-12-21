@@ -1,12 +1,15 @@
 USE business_intelligence;
 SELECT DATABASE();
 SELECT * FROM sales;
+-- Non-correlated Subquery
 SELECT sale_id, region, product, sales_amount
 FROM sales
 WHERE sales_amount > (
     SELECT AVG(sales_amount)
     FROM sales
 );
+
+-- Correlated Subquery
 SELECT sale_id, region, product, sales_amount
 FROM sales s1
 WHERE sales_amount = (

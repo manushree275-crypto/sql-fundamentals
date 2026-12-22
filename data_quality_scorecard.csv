@@ -1,0 +1,7 @@
+Dimension,Score (%),Status,Recommendations
+Completeness,95.92,Needs Improvement,Review missing values in important columns.
+Accuracy,100.0,Good,Verify data against trusted sources.
+Consistency,100.0,Good,Maintain consistent data formats and categories.
+Timeliness,99.89,Good,Monitor data updates regularly.
+Uniqueness,100.0,Good,Remove duplicate records when identified.
+Validity,99.92,Good,Correct invalid ratings and date formats.

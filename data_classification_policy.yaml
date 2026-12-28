@@ -1,0 +1,34 @@
+
+policy_name: Netflix Data Classification Policy
+
+classifications:
+  Public:
+    description: Information safe for public access
+    protection: No masking required
+
+  Internal:
+    description: Information used within the organisation
+    protection: Restricted access
+
+  Confidential:
+    description: Sensitive personal or business information
+    protection: Masking or tokenisation
+
+columns:
+  show_id: Internal
+  type: Public
+  title: Public
+  director: Public
+  cast: Public
+  country: Public
+  date_added: Internal
+  release_year: Public
+  rating: Public
+  duration: Public
+  listed_in: Public
+  description: Public
+
+pii_strategy:
+  customer_email: Masking
+  phone_number: Masking
+  customer_id: Tokenisation

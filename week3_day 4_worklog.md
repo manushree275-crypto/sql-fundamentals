@@ -1,0 +1,3 @@
+# Week 3 – Day 4 Work Log
+
+Today, I completed the Restaurant Performance Dashboard using Looker Studio. I created KPI scorecards to display average rating, refund rate, average delivery time, and total orders. I also added charts for top 10 restaurants by order volume, monthly orders trend, monthly average rating trend, and refund rate distribution. A restaurant performance ranking table, date range filter, and restaurant dropdown control were included to make the dashboard interactive. The dashboard provides a clear overview of restaurant performance and helps compare key business metrics.

@@ -1,0 +1,27 @@
+# Retail Business KPI Dashboard – Performance Narrative
+
+## 1. Overview
+The Retail Business KPI Dashboard was developed using the Sample Superstore dataset to analyse sales, profitability, order performance and customer segments. It provides an overview of business performance through KPI scorecards, charts and interactive filters.
+
+## 2. KPI Performance Analysis
+The dashboard currently displays total sales of 1,006 and total profit of 258.23. The average order value is ₹335.33, while the profit margin is 25.67%. The total orders scorecard displays 3 orders. These values represent the currently displayed dashboard state and should be checked with all filters cleared before being treated as overall business results.
+
+## 3. Sales Trend Analysis
+The Monthly Sales Trend chart shows fluctuations in sales across the available period from 2014 to 2017. Several noticeable spikes indicate periods of higher sales activity, while other periods show comparatively lower sales. This suggests that sales performance varies over time.
+
+## 4. Category Performance
+The Profit by Category chart shows that Office Supplies contributes the highest profit, followed by Technology. Furniture displays a negative profit contribution, indicating a potential area for further investigation. The business should review the costs, discounts and pricing strategies associated with Furniture products.
+
+## 5. Regional Performance
+The Profit by Region chart shows Central as the strongest contributor to profit, followed by West. Only these two regions are visible in the current chart, so the remaining regions should be checked before making a complete regional comparison.
+
+## 6. Customer Segment Analysis
+The Sales by Customer Segment chart indicates that Consumer customers account for approximately 95.9% of the displayed sales, while Corporate represents a much smaller share. This suggests that the Consumer segment is the major contributor in the current dashboard view.
+
+## 7. Anomalies and Recommendations
+The dashboard displays only three total orders, and some charts show only a limited number of categories or regions. These results may be affected by the selected filters or data configuration. The dashboard should be checked with all filters set to All before drawing final conclusions.
+
+The business should investigate the negative profit in Furniture, analyse monthly sales fluctuations, improve performance in weaker regions and explore opportunities to increase sales from the Corporate segment.
+
+## 8. Conclusion
+The KPI dashboard helps monitor important retail business indicators and identify areas requiring attention. It supports data-driven decision-making by presenting sales, profit, order and customer segment performance in a single interactive view.

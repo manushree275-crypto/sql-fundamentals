@@ -1,0 +1,59 @@
+
+dataContractSpecification: 0.9.3
+
+id: netflix-content-v1
+
+info:
+  title: Netflix Content Data Contract
+  owner: Manushree
+  producer: Data Analytics Intern
+  consumer: BI Dashboard Team
+  description: Data quality contract for Netflix content dataset
+
+quality:
+  completeness: 95
+  uniqueness: 100
+  freshness: 24 hours
+
+models:
+  netflix_titles:
+    fields:
+      show_id:
+        type: string
+        required: true
+        unique: true
+
+      type:
+        type: string
+        required: true
+        allowed_values:
+          - Movie
+          - TV Show
+
+      title:
+        type: string
+        required: true
+
+      release_year:
+        type: integer
+        minimum: 1900
+        maximum: 2026
+
+      rating:
+        type: string
+        required: false
+        classification: internal
+
+      date_added:
+        type: date
+        required: false
+
+      listed_in:
+        type: string
+        required: false
+
+      country:
+        type: string
+        required: false
+
+  
